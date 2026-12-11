@@ -1,0 +1,6 @@
+pygame>=2.0
+numpy>=1.17
+pillow>=9.0
+
+# optional - lets the portrait find your eyes automatically so it can blink:
+# mediapipe
