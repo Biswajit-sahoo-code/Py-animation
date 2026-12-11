@@ -22,7 +22,7 @@ Built with Python, [pygame](https://www.pygame.org), NumPy and Pillow.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/living-ascii.git
+git clone https://github.com/Biswajit-sahoo-code/living-ascii.git
 cd living-ascii
 pip install -r requirements.txt
 
@@ -138,4 +138,4 @@ committed by accident.
 
 ## License
 
-MIT - see [LICENSE](LICENSE). Copyright (c) 2026 Bikan.
+MIT - see [LICENSE](LICENSE). Copyright (c) 2026 Biswajit sahoo.
