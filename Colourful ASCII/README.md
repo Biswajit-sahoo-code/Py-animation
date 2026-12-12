@@ -5,9 +5,7 @@ Turns a video into a colourful ASCII video and keeps the original audio.
 ## Scripts
 | File | Output |
 |---|---|
-| `ascii_video.py` | Standard, 160 characters per row |
 | `ascii_video_hd.py` | HD, 320 characters per row (1920x1080 for 16:9 input) |
-| `ascii_reel.py` | 1080x1920 reel: ASCII video on top, code typing below |
 
 ## Requirements
 - Python 3.9 or newer
