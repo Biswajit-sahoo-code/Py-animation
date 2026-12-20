@@ -1,0 +1,4 @@
+numpy
+opencv-python
+pillow
+#fmpeg on PATH (for H.264 + audio).
