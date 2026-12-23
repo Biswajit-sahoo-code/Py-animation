@@ -1,0 +1,17 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Created by: Neutron.py
+# Instagram: @neutron.py
+# GitHub: github.com/Biswajit-sahoo-code
+# Original project – Please credit the creator.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#
+# Python 3.9 or newer.  Install with:   pip install -r requirements.txt
+
+opencv-python>=4.5        # image warps, blur, person segmentation (GrabCut)
+numpy>=1.23               # fast arrays
+Pillow>=10.1              # text rendering (needs 10.1+ for scalable default font)
+fonttools>=4.40           # checks which characters a font file contains
+
+# Bundles an ffmpeg program, so you do NOT have to install ffmpeg yourself.
+# (If ffmpeg is already on your PATH, that one is used instead.)
+imageio-ffmpeg>=0.4.8
