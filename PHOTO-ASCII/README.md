@@ -24,7 +24,7 @@ Built with Python, [pygame](https://www.pygame.org), NumPy and Pillow.
 ```bash
 git clone https://github.com/Biswajit-sahoo-code/living-ascii.git
 cd living-ascii
-pip install -r requirements.txt
+pip install -r requirement.txt
 
 python living_ascii.py path/to/your_photo.png
 ```
@@ -109,7 +109,7 @@ The engine (`ParticleField`) is pure NumPy, so it can be tested and reused witho
 living_ascii.py     the whole program
 minimal.py          ~100-line version - easiest place to start reading
 test_engine.py      headless tests (no pygame, no photo needed)
-requirements.txt    dependencies
+requirement.txt    dependencies
 ```
 
 Run the tests: `python -m unittest test_engine -v`
