@@ -1,3 +1,9 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Created by: Neutron.py
+# Instagram: @neutron.py
+# GitHub: github.com/Biswajit-sahoo-code
+# Original project – Please credit the creator.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 """Render the painting film.  python render.py photo.png -o portrait.mp4"""
 import argparse, subprocess, wave, os, tempfile
 import cv2
