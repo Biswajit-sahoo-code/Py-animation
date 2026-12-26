@@ -15,3 +15,10 @@ Options: `--style oil_pastel|impressionist|acrylic`, `--intensity 0.6-1.6`, `--s
     python app.py
 
 Best results: one person, front-facing, good light, head and shoulders, background that differs from the hair.
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Created by: Neutron.py
+# Instagram: @neutron.py
+# GitHub: github.com/Biswajit-sahoo-code
+# Original project – Please credit the creator.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
