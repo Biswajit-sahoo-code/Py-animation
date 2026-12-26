@@ -1,0 +1,6 @@
+photo.png
+*.mp4
+*_painting.png
+paint_the_portrait.html
+.venv/
+__pycache__/
