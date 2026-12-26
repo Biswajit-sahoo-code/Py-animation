@@ -1,3 +1,9 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Created by: Neutron.py
+# Instagram: @neutron.py
+# GitHub: github.com/Biswajit-sahoo-code
+# Original project – Please credit the creator.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 """Interactive studio:  python app.py  then open the printed local address."""
 import os, tempfile
 import cv2
