@@ -1,3 +1,9 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Created by: Neutron.py
+# Instagram: @neutron.py
+# GitHub: github.com/Biswajit-sahoo-code
+# Original project – Please credit the creator.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 """Stroke-based oil-pastel portrait painter: analysis, masks and stroke generation."""
 import cv2
 import numpy as np
