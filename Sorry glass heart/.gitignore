@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded and generated files
+fonts/
+audio.wav
+still_*.png
+*.mp4
+
+# Editor and system
+.vscode/
+.DS_Store
+Thumbs.db
