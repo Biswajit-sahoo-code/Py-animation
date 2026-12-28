@@ -1,0 +1,7 @@
+numpy
+pillow
+opencv-python
+moderngl
+uharfbuzz
+freetype-py
+imageio-ffmpeg
