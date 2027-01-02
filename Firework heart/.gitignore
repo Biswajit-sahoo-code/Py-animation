@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated media
+*.mp4
+*.wav
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
